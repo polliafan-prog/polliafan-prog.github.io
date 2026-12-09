@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://polliafan-prog.github.io/games/sitemap.xml
+Sitemap: https://logo-igry.ru/games/sitemap.xml
